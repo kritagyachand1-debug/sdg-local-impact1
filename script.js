@@ -305,3 +305,53 @@ function findRecordById(id) {
     return records.find(record => record.id === id);
 }
 
+// ========================================
+// DISPLAY SUBMITTED REPORTS
+// ========================================
+
+const reportsContainer =
+    document.getElementById("reports-container");
+
+function displayReports() {
+    reportsContainer.replaceChildren();
+
+    if (reports.length === 0) {
+        const message = document.createElement("p");
+        message.textContent = "No reports submitted yet.";
+        reportsContainer.appendChild(message);
+        return;
+    }
+
+    reports.forEach(report => {
+        const article = document.createElement("article");
+        article.className = "record-card";
+
+        const heading = document.createElement("h3");
+        heading.textContent = report.category;
+
+        const area = document.createElement("p");
+        area.textContent = `Area: ${report.area}`;
+
+        const description = document.createElement("p");
+        description.textContent =
+            `Description: ${report.description}`;
+
+        const status = document.createElement("p");
+        status.textContent = `Status: ${report.status}`;
+
+        article.append(
+            heading,
+            area,
+            description,
+            status
+        );
+
+        reportsContainer.appendChild(article);
+    });
+}
+
+// Show saved reports when the page loads
+displayReports();
+
+// START APPLICATION
+loadRecords();
