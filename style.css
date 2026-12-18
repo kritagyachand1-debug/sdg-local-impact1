@@ -1,0 +1,415 @@
+
+/* =================================
+   1. CSS VARIABLES
+================================= */
+
+:root {
+    --primary: #176b45;
+    --primary-dark: #104b32;
+    --secondary: #e9f5ed;
+    --accent: #f2b84b;
+    --background: #f7faf8;
+    --surface: #ffffff;
+    --text: #26352c;
+    --muted: #66756b;
+    --border: #dce7df;
+    --danger: #c0392b;
+    --shadow: 0 8px 25px rgba(20, 60, 38, 0.08);
+}
+
+/* =================================
+   2. GENERAL STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+.container {
+    width: 92%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+h1, h2, h3 {
+    line-height: 1.25;
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-bottom: 16px;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button, input, select, textarea {
+    font: inherit;
+}
+
+/* Visible keyboard focus */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+
+/* =================================
+   3. HEADER AND NAVIGATION
+================================= */
+
+.site-header {
+    background: var(--surface);
+    box-shadow: var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.site-header .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 0;
+}
+
+.logo {
+    color: var(--primary);
+    font-size: 1.35rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+/* =================================
+   4. HERO SECTION
+================================= */
+
+.hero {
+    background: linear-gradient(
+        120deg,
+        var(--primary-dark),
+        var(--primary)
+    );
+    color: white;
+    padding: 75px 0;
+    text-align: center;
+}
+
+.eyebrow {
+    color: #d6f3df;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+
+.hero h1 {
+    font-size: 2.2rem;
+    max-width: 750px;
+    margin: 15px auto;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--accent);
+    color: #26352c;
+    border: none;
+    border-radius: 7px;
+    padding: 12px 22px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn:hover {
+    filter: brightness(0.95);
+}
+
+/* =================================
+   5. GENERAL SECTIONS
+================================= */
+
+.section {
+    padding-top: 55px;
+    padding-bottom: 55px;
+}
+
+.section > p {
+    color: var(--muted);
+}
+
+/* =================================
+   6. SUMMARY CARDS - CSS GRID
+================================= */
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+}
+
+.summary-card {
+    background: var(--surface);
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.summary-card h3 {
+    color: var(--muted);
+    font-size: 1rem;
+}
+
+.summary-card p {
+    color: var(--primary);
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 10px 0 0;
+}
+
+/* =================================
+   7. SEARCH AND FILTER CONTROLS
+================================= */
+
+.controls {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    margin: 25px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.controls label {
+    font-weight: bold;
+}
+
+.controls input,
+.controls select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: white;
+}
+
+/* =================================
+   8. RECORD CARDS - CSS GRID
+================================= */
+
+.records-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.record-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: var(--shadow);
+}
+
+.record-card h3 {
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
+.record-card p {
+    margin-bottom: 8px;
+}
+
+.record-card .category {
+    display: inline-block;
+    background: var(--secondary);
+    color: var(--primary-dark);
+    border-radius: 20px;
+    padding: 4px 12px;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.record-card button {
+    margin-top: 12px;
+}
+
+.empty-message,
+.error-message {
+    color: var(--danger);
+    padding: 15px;
+}
+
+/* =================================
+   9. REPORT FORM
+================================= */
+
+#report-form {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: var(--shadow);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: white;
+}
+
+.error {
+    color: var(--danger);
+    font-size: 0.85rem;
+    margin-top: 5px;
+}
+
+#form-message {
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+/* =================================
+   10. FOOTER
+================================= */
+
+.site-footer {
+    background: var(--primary-dark);
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+}
+
+.site-footer p {
+    margin-bottom: 5px;
+}
+
+/* =================================
+   11. TABLET RESPONSIVENESS
+================================= */
+
+@media (min-width: 600px) {
+    .site-header .container {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .summary-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .records-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .controls {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        align-items: center;
+    }
+}
+
+/* =================================
+   12. DESKTOP RESPONSIVENESS
+================================= */
+
+@media (min-width: 1000px) {
+    .hero {
+        padding: 110px 0;
+    }
+
+    .hero h1 {
+        font-size: 3.2rem;
+    }
+
+    .records-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .controls {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .section {
+        padding-top: 75px;
+        padding-bottom: 75px;
+    }
+}
+
+/* =================================
+   13. REDUCED MOTION ACCESSIBILITY
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
