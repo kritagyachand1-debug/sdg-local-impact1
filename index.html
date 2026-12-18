@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Waste collection information for residents of Bhaktapur Ward 1.">
+    <title>Bhaktapur Clean Ward | Waste Information</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Website Header -->
+    <header class="site-header">
+        <div class="container">
+            <a href="#" class="logo">Bhaktapur Clean Ward</a>
+
+            <nav aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#collection">Collection Info</a></li>
+                    <li><a href="#report">Report Issue</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <p class="eyebrow">SDG 11 · Sustainable Communities</p>
+                <h1>A Cleaner Bhaktapur Starts With Us</h1>
+                <p>
+                    Find waste collection information, learn how to
+                    separate waste, and help keep Ward No. 1 clean.
+                </p>
+                <a href="#collection" class="btn">Explore Collection Info</a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section container">
+            <h2>About Our Project</h2>
+            <p>
+                Bhaktapur Clean Ward is a local information website
+                designed to help residents of Bhaktapur Municipality,
+                Ward No. 1 access waste collection information.
+            </p>
+            <p>
+                Proper waste management supports cleaner streets,
+                healthier communities and Sustainable Development
+                Goal 11.
+            </p>
+        </section>
+
+        <!-- Summary Section -->
+        <section id="summary" class="section container">
+            <h2>Collection Overview</h2>
+
+            <div class="summary-grid">
+                <article class="summary-card">
+                    <h3>Total Records</h3>
+                    <p id="total-records">0</p>
+                </article>
+
+                <article class="summary-card">
+                    <h3>Average Fee</h3>
+                    <p id="average-fee">0</p>
+                </article>
+
+                <article class="summary-card">
+                    <h3>Categories</h3>
+                    <p id="total-categories">0</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Collection Information -->
+        <section id="collection" class="section container">
+            <h2>Waste Collection Information</h2>
+            <p>Search and explore local waste collection records.</p>
+
+            <div class="controls">
+                <label for="search-input">Search records</label>
+                <input
+                    type="search"
+                    id="search-input"
+                    placeholder="Search by area or name"
+                >
+
+                <label for="category-filter">Filter by category</label>
+                <select id="category-filter">
+                    <option value="all">All Categories</option>
+                </select>
+
+                <label for="sort-select">Sort by fee</label>
+                <select id="sort-select">
+                    <option value="ascending">Lowest fee first</option>
+                    <option value="descending">Highest fee first</option>
+                </select>
+
+                <label>
+                    <input type="checkbox" id="favourites-only">
+                    Show favourites only
+                </label>
+            </div>
+
+            <div id="records-container" class="records-grid">
+                <p>Loading collection information...</p>
+            </div>
+        </section>
+
+        <!-- Report Form -->
+        <section id="report" class="section container">
+            <h2>Report a Waste Collection Issue</h2>
+            <p>Submit information about a missed collection or waste problem.</p>
+
+            <form id="report-form" novalidate>
+
+                <div class="form-group">
+                    <label for="reporter-name">Your name</label>
+                    <input type="text" id="reporter-name" required>
+                    <small class="error" id="name-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="report-area">Area or location</label>
+                    <input type="text" id="report-area" required>
+                    <small class="error" id="area-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="issue-category">Issue category</label>
+                    <select id="issue-category" required>
+                        <option value="">Select an issue</option>
+                        <option value="Missed collection">Missed collection</option>
+                        <option value="Overflowing waste">Overflowing waste</option>
+                        <option value="Other">Other</option>
+                    </select>
+                    <small class="error" id="category-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="issue-description">Describe the issue</label>
+                    <textarea id="issue-description" rows="4" required></textarea>
+                    <small class="error" id="description-error"></small>
+                </div>
+
+                <button type="submit" class="btn">Submit Report</button>
+                <p id="form-message" role="status" aria-live="polite"></p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Website Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>Bhaktapur Clean Ward | SDG 11 Project</p>
+            <p>Bhaktapur Municipality, Ward No. 1, Nepal</p>
+            <p>Promoting cleaner streets and sustainable communities.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
