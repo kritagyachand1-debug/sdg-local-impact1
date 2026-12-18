@@ -198,3 +198,110 @@ recordsContainer.addEventListener("click", event => {
 // ========================================
 
 loadRecords();
+
+// ========================================
+// 10. REPORT FORM AND VALIDATION
+// ========================================
+
+const reportForm = document.getElementById("report-form");
+
+const nameInput = document.getElementById("reporter-name");
+const areaInput = document.getElementById("report-area");
+const issueCategory = document.getElementById("issue-category");
+const descriptionInput = document.getElementById("issue-description");
+
+const formMessage = document.getElementById("form-message");
+
+// Load previously saved reports
+reports = JSON.parse(
+    localStorage.getItem("reports") || "[]"
+);
+
+// ========================================
+// 11. FORM SUBMISSION
+// ========================================
+
+reportForm.addEventListener("submit", event => {
+    event.preventDefault();
+
+    // Clear previous error messages
+    document.getElementById("name-error").textContent = "";
+    document.getElementById("area-error").textContent = "";
+    document.getElementById("category-error").textContent = "";
+    document.getElementById("description-error").textContent = "";
+
+    formMessage.textContent = "";
+
+    let isValid = true;
+
+    // Validate name
+    if (nameInput.value.trim().length < 2) {
+        document.getElementById("name-error").textContent =
+            "Please enter a name with at least 2 characters.";
+        isValid = false;
+    }
+
+    // Validate area
+    if (areaInput.value.trim().length < 2) {
+        document.getElementById("area-error").textContent =
+            "Please enter a valid area.";
+        isValid = false;
+    }
+
+    // Validate issue category
+    if (!issueCategory.value) {
+        document.getElementById("category-error").textContent =
+            "Please select an issue category.";
+        isValid = false;
+    }
+
+    // Validate description
+    if (descriptionInput.value.trim().length < 10) {
+        document.getElementById("description-error").textContent =
+            "Please describe the issue using at least 10 characters.";
+        isValid = false;
+    }
+
+    // Stop if validation fails
+    if (!isValid) {
+        formMessage.textContent =
+            "Please correct the errors above.";
+        return;
+    }
+
+    // Create report object
+    const newReport = {
+        id: Date.now(),
+        name: nameInput.value.trim(),
+        area: areaInput.value.trim(),
+        category: issueCategory.value,
+        description: descriptionInput.value.trim(),
+        submittedAt: new Date().toISOString(),
+        status: "Pending review"
+    };
+
+    // Save report
+    reports.push(newReport);
+
+    localStorage.setItem(
+        "reports",
+        JSON.stringify(reports)
+    );
+
+    formMessage.textContent =
+        "Your report has been submitted successfully!";
+
+    reportForm.reset();
+
+    console.log("Saved report:", newReport);
+});
+
+// ========================================
+// 12. FIND METHOD EXAMPLE
+// ========================================
+
+// Find a record using its ID
+function findRecordById(id) {
+    return records.find(record => record.id === id);
+}
+
