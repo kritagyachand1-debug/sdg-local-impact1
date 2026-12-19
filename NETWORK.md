@@ -92,3 +92,9 @@ The website uses HTTP requests to load JSON data
 and JavaScript to display and process that information.
 HTTPS will provide encrypted communication when
 the website is deployed using GitHub Pages.
+Request URL :https://kritagyachand1-debug.github.io/sdg-local-impact1/data.json
+Request method :GET
+Status code: 200 OK (from disk cache)
+cache-control: max-age=600
+content-type: application/json; charset=utf-8
+etag: W/"6b269c9d-106"
