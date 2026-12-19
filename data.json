@@ -10,7 +10,7 @@
     "fee": 100,
     "source": "Information received from Ward No. 1",
     "checkedDate": "2026-12-19"
-  }
+  },
 
 
 {
@@ -23,7 +23,7 @@
   "fee": 150,
   "source": "First-hand field observation",
   "checkedDate": "2026-12-19"
-}
+},
 
 {
   "id": 3,
@@ -36,6 +36,7 @@
   "source": "Field survey",
   "checkedDate": "2026-12-19"
 },
+
 {
   "id": 4,
   "name": "Road Junction Waste Collection Point",
@@ -47,6 +48,7 @@
   "source": "Field survey",
   "checkedDate": "2026-12-19"
 },
+
 {
   "id": 5,
   "name": "Lokanthali Chowk Waste Collection Point",
@@ -58,6 +60,7 @@
   "source": "Field survey",
   "checkedDate": "2026-12-19"
 },
+
 {
   "id": 6,
   "name": "Eye Hospital Waste Collection Point",
@@ -69,6 +72,7 @@
   "source": "Field survey",
   "checkedDate": "2026-12-19"
 },
+
 {
   "id": 7,
   "name": "Dakshinkali Mandir Waste Collection Point",
