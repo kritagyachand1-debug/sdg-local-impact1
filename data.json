@@ -8,81 +8,75 @@
     "day": "Sunday and Friday",
     "hours": "6:00 AM",
     "fee": 100,
-    "source": "Information received from Ward No. 1",
+    "source": "First-hand field observation",
     "checkedDate": "2026-12-19"
   },
-
-
-{
-  "id": 2,
-  "name": "Akashe Pool Waste Collection Point",
-  "area": "Near Akashe Pool, Ward No. 1",
-  "category": "Mixed Waste",
-  "day": "Friday",
-  "hours": "5:00 PM",
-  "fee": 150,
-  "source": "First-hand field observation",
-  "checkedDate": "2026-12-19"
-},
-
-{
-  "id": 3,
-  "name": "Matribhumi School Waste Collection Point",
-  "area": "Near Matribhumi School, Ward No. 1",
-  "category": "Separated Waste",
-  "day": "Sunday",
-  "hours": "6:00 AM",
-  "fee": 100,
-  "source": "Field survey",
-  "checkedDate": "2026-12-19"
-},
-
-{
-  "id": 4,
-  "name": "Road Junction Waste Collection Point",
-  "area": "Near road junction, Ward No. 1",
-  "category": "Mixed Waste",
-  "day": "Thursday",
-  "hours": "5:00 AM and 4:00 PM",
-  "fee": 100,
-  "source": "Field survey",
-  "checkedDate": "2026-12-19"
-},
-
-{
-  "id": 5,
-  "name": "Lokanthali Chowk Waste Collection Point",
-  "area": "Near Lokanthali Chowk, Ward No. 1",
-  "category": "Mixed Waste",
-  "day": "Sunday and Friday",
-  "hours": "3:00 PM",
-  "fee": 100,
-  "source": "Field survey",
-  "checkedDate": "2026-12-19"
-},
-
-{
-  "id": 6,
-  "name": "Eye Hospital Waste Collection Point",
-  "area": "Near Eye Hospital, Ward No. 1",
-  "category": "Separated Waste",
-  "day": "Friday",
-  "hours": "2:00 PM",
-  "fee": 200,
-  "source": "Field survey",
-  "checkedDate": "2026-12-19"
-},
-
-{
-  "id": 7,
-  "name": "Dakshinkali Mandir Waste Collection Point",
-  "area": "Near Dakshinkali Mandir, Ward No. 1",
-  "category": "Mixed Waste",
-  "day": "Sunday",
-  "hours": "4:00 PM",
-  "fee": 150,
-  "source": "Field survey",
-  "checkedDate": "2026-12-19"
-}
+  {
+    "id": 2,
+    "name": "Akashe Pool Waste Collection Point",
+    "area": "Near Akashe Pool, Ward No. 1",
+    "category": "Mixed Waste",
+    "day": "Friday",
+    "hours": "5:00 PM",
+    "fee": 150,
+    "source": "First-hand field observation",
+    "checkedDate": "2026-12-19"
+  },
+  {
+    "id": 3,
+    "name": "Matribhumi School Waste Collection Point",
+    "area": "Near Matribhumi School, Ward No. 1",
+    "category": "Separated Waste",
+    "day": "Sunday",
+    "hours": "6:00 AM",
+    "fee": 100,
+    "source": "First-hand field observation",
+    "checkedDate": "2026-12-19"
+  },
+  {
+    "id": 4,
+    "name": "Road Junction Waste Collection Point",
+    "area": "Near road junction, Ward No. 1",
+    "category": "Mixed Waste",
+    "day": "Thursday",
+    "hours": "5:00 AM and 4:00 PM",
+    "fee": 100,
+    "source": "First-hand field observation",
+    "checkedDate": "2026-12-19"
+  },
+  {
+    "id": 5,
+    "name": "Lokanthali Chowk Waste Collection Point",
+    "area": "Near Lokanthali Chowk, Ward No. 1",
+    "category": "Mixed Waste",
+    "day": "Sunday and Friday",
+    "hours": "3:00 PM",
+    "fee": 100,
+    "source": "First-hand field observation",
+    "checkedDate": "2026-12-19"
+  },
+  {
+    "id": 6,
+    "name": "Eye Hospital Waste Collection Point",
+    "area": "Near Eye Hospital, Ward No. 1",
+    "category": "Separated Waste",
+    "day": "Friday",
+    "hours": "2:00 PM",
+    "fee": 200,
+    "source": "First-hand field observation",
+    "checkedDate": "2026-12-19"
+  },
+  {
+    "id": 7,
+    "name": "Dakshinkali Mandir Waste Collection Point",
+    "area": "Near Dakshinkali Mandir, Ward No. 1",
+    "category": "Mixed Waste",
+    "day": "Sunday",
+    "hours": "4:00 PM",
+    "fee": 150,
+    "source": "First-hand field observation",
+    "checkedDate": "2026-12-19"
+  }
 ]
+
 
