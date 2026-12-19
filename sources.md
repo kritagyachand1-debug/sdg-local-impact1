@@ -20,3 +20,21 @@ For every locally collected record, document:
 - Collection method (observation, interview or official record)
 - Date information was collected
 - Information verified
+
+## Data verification note
+
+Historical waste-management information is used only
+for background. Current collection schedules, fees
+and locations must be independently verified.
+
+Local records will be collected through ward-office
+inquiries, resident interviews and direct observation.
+## 4. Historical Waste Generation Statistic
+
+- Publisher: Practical Action Nepal
+- Report: Best Practices on Solid Waste Management of Nepalese Cities
+- Publication: November 2008
+- Figure: Approximately 25 tonnes of waste per day
+- Scope: Bhaktapur Municipality, not Ward 1 alone
+- Data reference: Bhaktapur Municipality, 2008
+- URL: https://www.knowwaste.net/Documents/Best%20practices%20on%20solid%20waste%20management%20of%20Nepalese%20cities.pdf

@@ -1,2 +1,14 @@
 
-[]
+[
+  {
+    "id": 1,
+    "name": "Lokanthali Ward 1",
+    "area": "Lokanthali chowk",
+    "category": "Organic",
+    "day": "Tuesday",
+    "hours": "11:00 AM - 3:00 PM",
+    "fee": 100,
+    "source": "Ward office interview",
+    "checkedDate": "2026-12-18"
+  }
+]
