@@ -96,3 +96,22 @@ inquiries, resident interviews and direct observation.
 
 Source type: Field survey.
 Verification date: 19 December 2026.
+
+## Field Survey Method
+
+All seven waste collection locations were personally
+visited and observed by the student.
+
+Information was collected through direct field observation
+of the collection locations and local waste collection
+arrangements.
+
+The following details were recorded:
+- Collection location
+- Collection day
+- Collection time
+- Collection fee
+- Waste separation practice
+
+Survey date: 19 December 2026.
+Survey area: Bhaktapur Municipality, Ward No. 1.
