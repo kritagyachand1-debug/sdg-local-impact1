@@ -38,3 +38,15 @@ inquiries, resident interviews and direct observation.
 - Scope: Bhaktapur Municipality, not Ward 1 alone
 - Data reference: Bhaktapur Municipality, 2008
 - URL: https://www.knowwaste.net/Documents/Best%20practices%20on%20solid%20waste%20management%20of%20Nepalese%20cities.pdf
+
+
+## Waste Collection Information
+
+- Location: Under the bridge between Jadibuti and Lokanthali.
+- Source: Information received from Ward No. 1.
+- Information collected: Collection days, time, fee,
+  location and waste separation practices.
+- Collection days: Sunday and Friday.
+- Collection time: 6:00 AM.
+- Collection fee: NPR 100.
+- Verification date: 19 December 2026.

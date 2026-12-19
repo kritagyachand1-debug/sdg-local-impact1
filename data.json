@@ -2,13 +2,14 @@
 [
   {
     "id": 1,
-    "name": "Lokanthali Ward 1",
-    "area": "Lokanthali chowk",
-    "category": "Organic",
-    "day": "Tuesday",
-    "hours": "11:00 AM - 3:00 PM",
+    "name": "Jadibuti-Lokanthali Waste Collection Point",
+    "area": "Under the bridge between Jadibuti and Lokanthali",
+    "category": "Mixed Waste",
+    "day": "Sunday and Friday",
+    "hours": "6:00 AM",
     "fee": 100,
-    "source": "Ward office interview",
-    "checkedDate": "2026-12-18"
+    "source": "Information received from Ward No. 1",
+    "checkedDate": "2026-12-19"
   }
 ]
+
