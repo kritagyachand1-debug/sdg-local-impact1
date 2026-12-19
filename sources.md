@@ -40,13 +40,59 @@ inquiries, resident interviews and direct observation.
 - URL: https://www.knowwaste.net/Documents/Best%20practices%20on%20solid%20waste%20management%20of%20Nepalese%20cities.pdf
 
 
-## Waste Collection Information
+## Source 1: Field Observation
 
 - Location: Under the bridge between Jadibuti and Lokanthali.
-- Source: Information received from Ward No. 1.
-- Information collected: Collection days, time, fee,
-  location and waste separation practices.
-- Collection days: Sunday and Friday.
-- Collection time: 6:00 AM.
-- Collection fee: NPR 100.
-- Verification date: 19 December 2026.
+- Source type: First-hand field observation.
+- Method: Personally visited the waste collection point and observed the location.
+- Information collected:
+  - Collection days: Sunday and Friday.
+  - Collection time: 6:00 AM.
+  - Collection fee: NPR 100.
+  - Waste separation: Organic and non-organic waste are mixed together.
+- Observation date: 19 December 2026.
+
+## Source 2: Akashe Pool
+
+- Location: Near Akashe Pool, Ward No. 1.
+- Source type: Field observation.
+- Collection day: Friday.
+- Collection time: 5:00 PM.
+- Collection fee: NPR 150.
+- Waste separation: Mixed waste.
+- Observation date: 19 December 2026.
+
+## Additional Waste Collection Locations
+
+### Source 3: Matribhumi School
+- Day: Sunday
+- Time: 6:00 AM
+- Fee: NPR 100
+- Waste type: Separated
+
+### Source 4: Road Junction
+- Day: Thursday
+- Times: 5:00 AM and 4:00 PM
+- Fee: NPR 100
+- Waste type: Mixed
+
+### Source 5: Lokanthali Chowk
+- Days: Sunday and Friday
+- Time: 3:00 PM
+- Fee: NPR 100
+- Waste type: Mixed
+
+### Source 6: Eye Hospital
+- Day: Friday
+- Time: 2:00 PM
+- Fee: NPR 200
+- Waste type: Separated
+
+### Source 7: Dakshinkali Mandir
+- Day: Sunday
+- Time: 4:00 PM
+- Fee: NPR 150
+- Waste type: Mixed
+
+Source type: Field survey.
+Verification date: 19 December 2026.
