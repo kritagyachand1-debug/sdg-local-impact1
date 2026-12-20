@@ -76,7 +76,98 @@
     "fee": 150,
     "source": "First-hand field observation",
     "checkedDate": "2026-12-19"
-  }
+  },
+{
+  "id": 8,
+  "name": "Budhathoki Tole Waste Collection Point",
+  "area": "Near Budhathoki Tole, Ward No. 1",
+  "category": "Mixed Waste",
+  "day": "Sunday",
+  "hours": "5:00 AM–6:00 PM",
+  "fee": 100,
+  "source": "First-hand field observation",
+  "checkedDate": "2026-12-19"
+},
+{
+  "id": 9,
+  "name": "Newar Tole Waste Collection Point",
+  "area": "Near Newar Tole, Ward No. 1",
+  "category": "Mixed Waste",
+  "day": "Friday",
+  "hours": "4:00 PM",
+  "fee": 100,
+  "source": "First-hand field observation",
+  "checkedDate": "2026-12-19"
+},
+{
+  "id": 10,
+  "name": "Gurung Tole Waste Collection Point",
+  "area": "Near Gurung Tole, Ward No. 1",
+  "category": "Mixed Waste",
+  "day": "Wednesday",
+  "hours": "8:00 AM",
+  "fee": 130,
+  "source": "First-hand field observation",
+  "checkedDate": "2026-12-19"
+},
+{
+  "id": 11,
+  "name": "Across Akashe Pool Waste Collection Point",
+  "area": "Across Akashe Pool, Ward No. 1",
+  "category": "Mixed Waste",
+  "day": "Sunday, Tuesday and Saturday",
+  "hours": "4:00 PM",
+  "fee": 200,
+  "source": "First-hand field observation",
+  "checkedDate": "2026-12-19"
+},
+{
+  "id": 12,
+  "name": "Hillside Waste Collection Point",
+  "area": "Near Hillside, Ward No. 1",
+  "category": "Mixed Waste",
+  "day": "Tuesday",
+  "hours": "3:00 PM",
+  "fee": 150,
+  "source": "First-hand field observation",
+  "checkedDate": "2026-12-19"
+},
+{
+  "id": 13,
+  "name": "Town Planning Waste Collection Point",
+  "area": "Town Planning, Ward No. 1",
+  "category": "Mixed Waste",
+  "day": "Sunday",
+  "hours": "7:00 AM",
+  "fee": 50,
+  "source": "First-hand field observation",
+  "checkedDate": "2026-12-19"
+},
+
+{
+  "id": 14,
+  "name": "Guthi Waste Collection Point",
+  "area": "Near Guthi, Ward No. 1",
+  "category": "Municipal Collection",
+  "day": "Every day",
+  "hours": "8:00 AM",
+  "fee": 0,
+  "source": "Field observation",
+  "checkedDate": "2026-12-19"
+},
+{
+  "id": 15,
+  "name": "Oda Karyalaya Waste Collection Point",
+  "area": "Near Oda Karyalaya, Ward No. 1",
+  "category": "Municipal Collection",
+  "day": "Sunday and Friday",
+  "hours": "6:00 PM",
+  "fee": 0,
+  "source": "Field observation",
+  "checkedDate": "2026-12-19"
+}
+
+
 ]
 
 
